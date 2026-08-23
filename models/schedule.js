@@ -9,7 +9,7 @@ import { ClassLibrary } from './class-library.js';
 export class Schedule extends Subject {
     static #RING_BELLS = 'RingBells';
     static #scheduleInfo = [
-        `2026, ${MyDate.AUG}, 24,  S, 4A/T4, 4B/W4, 4A/R4, 4B/F4`,
+        `2026, ${MyDate.AUG}, 24,  S,  S, W, R, F`,
         `2026, ${MyDate.AUG}, 31,  M, T, W, R, F`,
         `2026, ${MyDate.SEP},  7, X, 4A/T4, 4B/W4, 4A/R4, 4B/F4`,
         `2026, ${MyDate.SEP}, 14, M, T, W, R, F`,
@@ -19,7 +19,7 @@ export class Schedule extends Subject {
         `2026, ${MyDate.OCT}, 12, M, T, W, R, F`,
         `2026, ${MyDate.OCT}, 19, X, X, X, X, X`, // **** School Trip
         `2026, ${MyDate.OCT}, 26, X, 4A/T4, 4B/W4, 4A/R4, 4B/F4`,
-        `2026, ${MyDate.NOV},  2, M, T, W, S, S`,
+        `2026, ${MyDate.NOV},  2, M, T, W, R, F`,
         `2026, ${MyDate.NOV},  9, M, T, S, S, S`, // **** Play
         `2026, ${MyDate.NOV}, 16, M, T, W, R, F`,
         `2026, ${MyDate.NOV}, 23, S, S, X, X, X`, // **** Conferences
@@ -45,11 +45,11 @@ export class Schedule extends Subject {
         `2027, ${MyDate.APR}, 12, ERB1/ERB1, ERB2/ERB2, ERB3/ERB3, 4A/R4, 4B/F4`,
         `2027, ${MyDate.APR}, 19, M, T, W, R, F`,
         `2027, ${MyDate.APR}, 26, M, T, W, R, F`,
-        `2027, ${MyDate.MAY},  3, M, T, W, R, F`,
-        `2027, ${MyDate.MAY}, 10, 4A/M4, 4B/T4, 4A/AftShow, 4B/AftShow, 1-8/Super8`,
+        `2027, ${MyDate.MAY},  3, 4A/M4, 4B/T4, 4A/AftShow, 4B/AftShow, 1-8/Super8`,
+        `2027, ${MyDate.MAY}, 10, M, T, W, R, F`,
         `2027, ${MyDate.MAY}, 17, 4A/M4, 4B/T4, 4A/W4, 4B/R4, S`,
         `2027, ${MyDate.MAY}, 24, M, T, W, R, F`,
-        `2027, ${MyDate.MAY}, 31, 8-7/Exams, 6-5/Exams, 4-3/Exams,  2-1/Exams,` // Exams
+        `2027, ${MyDate.MAY}, 31, X, 8-6/Exams, 5-3/Exams, 2-1/Exams` // Exams
     ];
 
     // Memorial day? Presidents Day?
