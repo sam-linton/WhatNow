@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatNow?</title>
+    <link rel="icon" type="image/x-icon" href="what-now.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="./index.css">
+    <script type="module" src="./script.js" defer></script>
+</head>
+
+<body>
+    <!-- Menu bar and view that is  displayed -->
+    <div id="contents">
+
+        <!-- Menu Bar -->
+        <div id="menu-bar" class="menu-bar">
+
+            <!-- Menu items -->
+            <div id="menu-items" class="menu-items">
+                <div id="period-menu" class="menu-item">Period</div>
+                <div id="day-menu" class="menu-item">Day</div>
+                <div id="week-menu" class="menu-item">Week</div>
+                <div id="month-menu" class="menu-item">Month</div>
+                <div id="alarms-menu" class="menu-item">Alarms</div>
+                <div id="periods-menu" class="menu-item">Names</div>
+            </div>
+
+            <!-- Spacer -->
+            <div class="spacer"></div>
+
+            <!-- Hamburger -->
+            <div id="hamburger" class="icon menu-item hamburger">
+                <i class="fa fa-bars"></i>
+            </div>
+        </div>
+
+        <!-- Container for active view (one of those below) -->
+        <div id="active-view"></div>
+
+    </div>
+
+    <!-- Period View -->
+    <div id="period-view" class="period-view">
+
+        <!-- Date and Time -->
+        <div class="time-date">
+            <h2 id="current-date" class="period-text-h2">Date</h2>
+            <h2 id="current-time" class="period-text-h2">Time</h2>
+        </div>
+
+        <!-- Current period and when it ends -->
+        <div class="event-info">
+            <h1 id="event-name" class="period-text-h1">Period 1</h1>
+            <h2 id="next-info" class="period-text-h2">Ends at 8:00</h2>
+        </div>
+
+        <!-- Timer face -->
+        <canvas id="timer" class="timer"></canvas>
+    </div>
+
+    <!-- Day View -->
+    <div id="day-view" class="day-view">
+
+        <!-- Day Selector Control -->
+        <div id="day-selector" class="day-selector">
+            <i id="previous-day" class="material-icons day-changer">arrow_back</i>
+            <div class="date-display">
+                <h2 id="date-display"></h2>
+            </div>
+            <i id="next-day" class="material-icons day-changer">arrow_forward</i>
+        </div>
+
+        <!-- Return to today -->
+        <button id="today-button" class="today-button">Return to Today</button>
+
+        <!-- Label for Schedule Type -->
+        <h1 id="schedule-type-label" class="schedule-type-label"></h1>
+
+        <!-- Schedule Table -->
+        <table id="day-table" class="day-table"></table>
+
+    </div>
+
+    <!-- Week View -->
+    <div id="week-view" class="week-view">
+
+        <!-- Week Selector Control -->
+        <div id="week-selector" class="week-selector">
+            <i id="previous-week" class="material-icons day-changer">arrow_back</i>
+            <div class="date-range-display">
+                <h2 id="date-range-display"></h2>
+            </div>
+            <i id="next-week" class="material-icons week-changer">arrow_forward</i>
+        </div>
+
+        <!-- Return to this week -->
+        <button id="this-week-button" class="this-week-button">Return to Current Week</button>
+
+        <!-- Week Schedule Table -->
+        <table id="week-table" class="week-table"></table>
+    </div>
+
+    <!-- Month View -->
+    <div id="month-view" class="month-view">
+
+        <!-- Month Selector Control -->
+        <div id="month-selector" class="month-selector">
+            <i id="previous-month" class="material-icons month-changer">arrow_back</i>
+            <div class="month-display">
+                <h2 id="month-display">March 2022</h2>
+            </div>
+            <i id="next-month" class="material-icons month-changer">arrow_forward</i>
+        </div>
+
+        <!-- Return to this month -->
+        <button id="this-month-button" class="this-month-button">Return to Current Month</button>
+
+        <!-- Month Schedule Table -->
+        <table id="month-table" class="month-table"></table>
+    </div>
+
+    <!-- Alarms View -->
+    <div id="alarms-view" class="alarms-view">
+
+        <!-- Alarms Header -->
+        <div class="alarm-label">
+            <h1>Alarms</h1>
+        </div>
+
+        <!-- Alarms Table -->
+        <table id="alarms-table" class="alarms-table"></table>
+
+        <!-- Ring School Bells -->
+        <div class="option">
+            <label for="ring-school-bells">Ring School Bells</label>
+            <input id="ring-school-bells-checkbox" type="checkbox">
+        </div>
+    </div>
+
+    <!-- Names View -->
+    <div id="names-view" class="names-view">
+
+        <!-- Names Label -->
+        <div class="names-label">
+            <h1>Period Names</h1>
+        </div>
+
+        <!-- Names Table -->
+        <table id="names-table" class="names-table"></table>
+    </div>
+</body>
+
+</html>
