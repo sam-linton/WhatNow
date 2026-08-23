@@ -42,14 +42,14 @@ export class Schedule extends Subject {
         `2027, ${MyDate.MAR}, 22, M, T, W, R, F`,
         `2027, ${MyDate.MAR}, 29, X, X, X, X, X`,
         `2027, ${MyDate.APR},  5, M, T, W, R, F`,
-        // `2027, ${MyDate.APR}, 12, ERB1/ERB1, ERB2/ERB2, ERB3/ERB3, 4A/R4, 4B/F4`,
-        // `2027, ${MyDate.APR}, 19, M, T, W, R, F`,
-        // `2027, ${MyDate.APR}, 26, M, T, W, R, F`,
-        // `2027, ${MyDate.MAY},  3, 4A/M4, 4B/T4, 4A/AftShow, 4B/AftShow, 1-8/Super8`,
-        // `2027, ${MyDate.MAY}, 10, M, T, W, R, F`,
-        // `2027, ${MyDate.MAY}, 17, 4A/M4, 4B/T4, 4A/W4, 4B/R4, S`,
-        // `2027, ${MyDate.MAY}, 24, M, T, W, R, F`,
-        // `2027, ${MyDate.MAY}, 31, X, 8-6/Exams, 5-3/Exams, 2-1/Exams` // Exams
+        `2027, ${MyDate.APR}, 12, ERB1/ERB1, ERB2/ERB2, ERB3/ERB3, 4A/R4, 4B/F4`,
+        `2027, ${MyDate.APR}, 19, M, T, W, R, F`,
+        `2027, ${MyDate.APR}, 26, M, T, W, R, F`,
+        `2027, ${MyDate.MAY},  3, 4A/M4, 4B/T4, 4A/AftShow, 4B/AftShow, 1-8/Super8`,
+        `2027, ${MyDate.MAY}, 10, M, T, W, R, F`,
+        `2027, ${MyDate.MAY}, 17, 4A/M4, 4B/T4, 4A/W4, 4B/R4, S`,
+        `2027, ${MyDate.MAY}, 24, M, T, W, R, F`,
+        `2027, ${MyDate.MAY}, 31, X, 8-6/Exams, 5-3/Exams, 2-1/Exams, X` // Exams
     ];
 
     // Memorial day? Presidents Day?
