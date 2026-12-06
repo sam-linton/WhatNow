@@ -24,7 +24,7 @@ export class Schedule extends Subject {
         `2026, ${MyDate.NOV}, 16, M, T, W, R, F`,
         `2026, ${MyDate.NOV}, 23, S, S, X, X, X`, // **** Conferences
         `2026, ${MyDate.NOV}, 30, M, T, W, R, F`,
-        `2026, ${MyDate.DEC},  7, M, T, W, R, F`,
+        `2026, ${MyDate.DEC},  7, 4A/M4, 4B/T4, 4A/W4, 4B/R4, 1-8/BAD8`, 
         `2026, ${MyDate.DEC}, 14, 1-8/Super8, 1-2/Exams, 3-4/Exams, 5-6/Exams, 7-8/Exams`, // ***** Exams
         `2026, ${MyDate.DEC}, 21, X, X, X, X, X`,
         `2026, ${MyDate.DEC}, 28, X, X, X, X, X`,
